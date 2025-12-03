@@ -27,7 +27,7 @@ public class Variables_Primitivas {
         System.out.println("--------------------------Caracteres----------------------------");
         System.out.println("char = permite caracteres alfanumericos ");
         
-        System.out.println("-------------------------- True o Flase -------------------------");
+        System.out.println("-------------------------- Condiciones -------------------------");
         System.out.println("boolean = permite datos true o false ");
     }
 
